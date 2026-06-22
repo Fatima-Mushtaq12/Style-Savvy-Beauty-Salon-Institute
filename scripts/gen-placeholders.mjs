@@ -27,6 +27,10 @@ const ESPRESSO = "#3A2230";
 const CHAMPAGNE = "#C99A3F";
 const BRAND = "STYLE SAVVY";
 
+// Escape XML special characters so labels like "Mani & Pedi" produce valid SVG.
+const esc = (s) =>
+  String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
 function svg({ w, h, label, sub, idx = 0 }) {
   const [c1, c2] = PALETTES[idx % PALETTES.length];
   const cx = w / 2;
@@ -46,9 +50,9 @@ function svg({ w, h, label, sub, idx = 0 }) {
   <rect width="${w}" height="${h}" fill="url(#v)"/>
   <rect x="14" y="14" width="${w - 28}" height="${h - 28}" fill="none" stroke="${CHAMPAGNE}" stroke-opacity="0.55" stroke-width="1"/>
   <line x1="${cx - 26}" y1="${cy - 44}" x2="${cx + 26}" y2="${cy - 44}" stroke="${CHAMPAGNE}" stroke-width="1"/>
-  <text x="${cx}" y="${cy - 6}" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="${Math.round(Math.min(w, h) / 9)}" font-weight="400" fill="${ESPRESSO}" letter-spacing="1">${label}</text>
-  ${sub ? `<text x="${cx}" y="${cy + 30}" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="13" letter-spacing="4" fill="${ESPRESSO}" fill-opacity="0.55">${sub.toUpperCase()}</text>` : ""}
-  <text x="${cx}" y="${h - 28}" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="11" letter-spacing="3" fill="${ESPRESSO}" fill-opacity="0.4">${BRAND}</text>
+  <text x="${cx}" y="${cy - 6}" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="${Math.round(Math.min(w, h) / 9)}" font-weight="400" fill="${ESPRESSO}" letter-spacing="1">${esc(label)}</text>
+  ${sub ? `<text x="${cx}" y="${cy + 30}" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="13" letter-spacing="4" fill="${ESPRESSO}" fill-opacity="0.55">${esc(sub.toUpperCase())}</text>` : ""}
+  <text x="${cx}" y="${h - 28}" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="11" letter-spacing="3" fill="${ESPRESSO}" fill-opacity="0.4">${esc(BRAND)}</text>
 </svg>`;
 }
 

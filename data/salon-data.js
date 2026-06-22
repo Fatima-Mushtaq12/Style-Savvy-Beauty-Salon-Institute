@@ -15,7 +15,7 @@ export const salon = {
   brand: {
     name: "Style Savvy Beauty Salon & Institute",
     tagline: "Beauty, brought to life.",
-    logo: "/images/logo.png", // save your logo here as public/images/logo.png
+    logo: "/images/logo.jpg",
 
     signature: "Led by Sumbal",
   },
@@ -61,7 +61,7 @@ export const salon = {
       "From a relaxing facial to bridal glamour, every service is carried out with care, skill and genuinely cooperative staff — at prices that feel fair.",
     ],
     image: "/images/about.svg",
-    heroImage: "/images/hero.jpg", // save your hero banner here as public/images/hero.jpg
+    heroImage: "/images/hero.png", // your uploaded hero banner
     heroBanner: true, // banner already has text — only the booking buttons overlay
     stats: [
       { value: "4.5★", label: "Google rating" },
@@ -264,7 +264,6 @@ export const salon = {
     { id: "v6", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/875916108128572/", poster: "/images/video-2.svg" },
     { id: "v7", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/1523486998874573/", poster: "/images/video-3.svg" },
     { id: "v8", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/1865695881003696/", poster: "/images/video-4.svg" },
-    { id: "v9", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/836256288750333/", poster: "/images/video-1.svg" },
   ],
 
   /* ----------------------------------------------------------------- TEAM -- */
