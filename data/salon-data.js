@@ -61,6 +61,8 @@ export const salon = {
       "From a relaxing facial to bridal glamour, every service is carried out with care, skill and genuinely cooperative staff — at prices that feel fair.",
     ],
     image: "/images/about.svg",
+    heroImage: "/images/hero.jpg", // save your hero banner here as public/images/hero.jpg
+    heroBanner: true, // banner already has text — only the booking buttons overlay
     stats: [
       { value: "4.5★", label: "Google rating" },
       { value: "119", label: "Google reviews" },
