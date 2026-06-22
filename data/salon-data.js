@@ -24,12 +24,13 @@ export const salon = {
     phone: "+92 306 4411234",
     whatsapp: "923064411234", // digits only, with country code
     email: "", // no public email — the email options hide automatically
+    // NOTE: flyers show Faisal Town; your Google listing shows PIA Boulevard. Confirm which is current.
     address:
-      "406-E, Main PIA Boulevard, E Block, PIA Housing Scheme, Lahore 54000",
+      "938 Maulana Shoukat Ali Rd, Block C, Faisal Town, Lahore",
     mapUrl:
-      "https://www.google.com/maps/search/?api=1&query=Style+Savvy+Beauty+Salon+406-E+PIA+Boulevard+Lahore",
+      "https://www.google.com/maps/search/?api=1&query=Style+Savvy+Beauty+Salon+Faisal+Town+Lahore",
     mapEmbed:
-      "https://www.google.com/maps?q=406-E%20Main%20PIA%20Boulevard%2C%20E%20Block%2C%20Lahore&output=embed",
+      "https://www.google.com/maps?q=Maulana%20Shoukat%20Ali%20Road%2C%20Block%20C%2C%20Faisal%20Town%2C%20Lahore&output=embed",
   },
 
   /* --------------------------------------------------------------- REVIEWS -- */
@@ -69,10 +70,10 @@ export const salon = {
   /* ------------------------------------------------------------- SERVICES -- */
   services: [
     {
-      id: "hydra-facial",
-      name: "Hydra & Signature Facials",
-      descriptor: "Hydra, gold, gluta & glow facials for instant, fresh radiance.",
-      price: "from Rs 2,000",
+      id: "facials",
+      name: "Signature Facials",
+      descriptor: "Fruit, Gold, Prime, AhOrn3+ & Janssen facials for instant, glowing skin.",
+      price: "from Rs 1,500",
       duration: "By appointment",
       image: "/images/service-skin.svg",
       category: "Skin",
@@ -107,8 +108,8 @@ export const salon = {
     {
       id: "bridal-makeup",
       name: "Bridal & Make-up",
-      descriptor: "Bridal, party & natural make-up by talented artists.",
-      price: "Enquire",
+      descriptor: "Bridal deals (makeup, 6D lashes, hair, dupatta & more), party & natural looks.",
+      price: "from Rs 35,000",
       duration: "By appointment",
       image: "/images/service-lashes.svg",
       category: "Makeup",
@@ -134,8 +135,8 @@ export const salon = {
     {
       id: "waxing",
       name: "Waxing & Threading",
-      descriptor: "Body & Brazilian waxing, threading and brow shaping.",
-      price: "Enquire",
+      descriptor: "Full-body & Brazilian waxing, threading, brows (Rs 300) & upper lips (Rs 100).",
+      price: "from Rs 100",
       duration: "By appointment",
       image: "/images/service-manicure.svg",
       category: "Waxing",
@@ -143,8 +144,8 @@ export const salon = {
     {
       id: "lashes",
       name: "Lashes & Brows",
-      descriptor: "Eyelash extensions, lash lifts & eyebrow beautification.",
-      price: "Enquire",
+      descriptor: "Eyelash extensions, 6D lashes & eyebrow beautification.",
+      price: "from Rs 300",
       duration: "By appointment",
       image: "/images/service-pedicure.svg",
       category: "Lash & Brow",
