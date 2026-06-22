@@ -15,7 +15,8 @@ export const salon = {
   brand: {
     name: "Style Savvy Beauty Salon & Institute",
     tagline: "Beauty, brought to life.",
-    logo: "/logo.svg",
+    logo: "/images/logo.png", // save your logo here as public/images/logo.png
+
     signature: "Led by Sumbal",
   },
 
@@ -37,16 +38,16 @@ export const salon = {
   reviews: { rating: 4.5, count: 119 },
 
   /* ---------------------------------------------------------------- HOURS -- */
-  // NOTE: please confirm — Google shows "Opens 10 am". Adjust closing time.
   hours: [
-    { day: "Monday – Sunday", time: "10:00 AM — 9:00 PM" },
+    { day: "Monday – Saturday", time: "10:00 AM — 9:00 PM" },
+    { day: "Sunday", time: "11:30 AM — 9:00 PM" },
   ],
 
   /* --------------------------------------------------------------- SOCIAL -- */
   social: {
     instagram: "https://www.instagram.com/stylesavvybeautysalon/",
-    facebook: "https://www.facebook.com/stylesavvybeautysalon", // confirm exact page link
-    tiktok: "https://www.tiktok.com/@stylesavvybeautysalon", // confirm exact handle
+    facebook: "https://www.facebook.com/stylesavvybeautysalon/",
+    tiktok: "", // none provided — hides automatically
     google:
       "https://www.google.com/maps/search/?api=1&query=Style+Savvy+Beauty+Salon+406-E+PIA+Boulevard+Lahore",
   },
@@ -151,6 +152,10 @@ export const salon = {
       category: "Lash & Brow",
     },
   ],
+
+  // Extra services shown as a line under the services grid.
+  servicesNote:
+    "Also available: Blow-dry · Hair extensions · Permanent make-up · Perms · Shampoo & conditioning · Eyebrow shaping · Hair threading.",
 
   /* ------------------------------------------------------------ PROMOTION -- */
   promotion: {

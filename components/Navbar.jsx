@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { salon } from "@/data/salon-data";
 import { waLink } from "@/lib/links";
 import Button from "./ui/Button";
+import BrandLogo from "./ui/BrandLogo";
 
 const NAV = [
   { label: "About", href: "#about" },
@@ -49,8 +50,8 @@ export default function Navbar() {
         />
         <nav className="container-lux flex items-center justify-between px-gutter py-5">
           {/* Brand */}
-          <a href="#home" className="font-serif text-xl tracking-wide text-espresso" aria-label={salon.brand.name}>
-            {salon.brand.name}
+          <a href="#home" className="flex items-center text-espresso" aria-label={salon.brand.name}>
+            <BrandLogo imgClass="h-11 w-auto sm:h-12" textClass="text-espresso" />
           </a>
 
           {/* Desktop links */}

@@ -51,7 +51,7 @@ function ServiceCard({ service, index }) {
 }
 
 export default function Services() {
-  const { services } = salon;
+  const { services, servicesNote } = salon;
   return (
     <section id="services" className="section bg-bg-alt">
       <div className="container-lux">
@@ -67,6 +67,12 @@ export default function Services() {
             <ServiceCard key={service.id} service={service} index={i} />
           ))}
         </div>
+
+        {servicesNote && (
+          <Reveal delay={0.1}>
+            <p className="mt-10 max-w-3xl text-pretty text-sm text-ink">{servicesNote}</p>
+          </Reveal>
+        )}
       </div>
     </section>
   );
