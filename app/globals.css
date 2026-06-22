@@ -36,22 +36,22 @@
   }
 
   ::selection {
-    background: #C2A878;
-    color: #1A1512;
+    background: #D9B463;
+    color: #2A1622;
   }
 
   /* Accessible focus ring */
   :focus-visible {
-    outline: 2px solid #A8895C;
+    outline: 2px solid #B5832F;
     outline-offset: 3px;
     border-radius: 2px;
   }
 
   /* Custom underline-style scrollbar accent (desktop) */
   ::-webkit-scrollbar { width: 10px; }
-  ::-webkit-scrollbar-track { background: #EDE5DB; }
-  ::-webkit-scrollbar-thumb { background: #C9B7A6; border-radius: 999px; }
-  ::-webkit-scrollbar-thumb:hover { background: #C2A878; }
+  ::-webkit-scrollbar-track { background: #FBEDEC; }
+  ::-webkit-scrollbar-thumb { background: #E6CDCF; border-radius: 999px; }
+  ::-webkit-scrollbar-thumb:hover { background: #D9B463; }
 }
 
 @layer components {
@@ -64,7 +64,7 @@
   /* The signature 1px champagne hairline */
   .hairline {
     height: 1px;
-    background: linear-gradient(90deg, #C2A878, rgba(194, 168, 120, 0));
+    background: linear-gradient(90deg, #D9B463, rgba(217, 180, 99, 0));
   }
 
   /* Section wrapper: editorial gutters + generous vertical rhythm */
@@ -109,14 +109,14 @@
   .btn-primary {
     @apply bg-espresso text-bone;
   }
-  .btn-primary::after { background: #A8895C; }
-  .btn-primary:hover { color: #1A1512; }
+  .btn-primary::after { background: #C99A3F; }
+  .btn-primary:hover { color: #2A1622; }
 
   .btn-ghost {
     @apply border border-clay text-espresso bg-transparent;
   }
-  .btn-ghost::after { background: #E9D4CC; }
-  .btn-ghost:hover { color: #2B2320; border-color: #C2A878; }
+  .btn-ghost::after { background: #F4DADF; }
+  .btn-ghost:hover { color: #3A2230; border-color: #D9B463; }
 
   /* Animated underline text link */
   .link-underline {
@@ -129,7 +129,7 @@
     bottom: -2px;
     width: 100%;
     height: 1px;
-    background: #C2A878;
+    background: #C99A3F;
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.35s var(--ease-lux);

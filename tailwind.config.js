@@ -8,23 +8,24 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        // ---- Rose & Gold Glam theme ----
         // Primary
-        bone: "#F4EFE9",
-        espresso: "#2B2320",
-        noir: "#1A1512",
+        bone: "#FFF7F3", // warm cream (primary background)
+        espresso: "#3A2230", // deep plum-brown (primary text)
+        noir: "#2A1622", // rich plum (dark sections / footer / video)
         // Secondary
-        oat: "#E7DDD1",
-        clay: "#C9B7A6",
-        blush: "#E9D4CC",
+        oat: "#F8E6E6",
+        clay: "#E6CDCF", // soft rose-taupe (borders, muted UI)
+        blush: "#F4DADF",
         // Accent
-        champagne: "#C2A878",
-        gold: "#A8895C",
-        rose: "#B98A7E",
+        champagne: "#D9B463", // bright gold (accents on dark, hairlines)
+        gold: "#B5832F", // rich gold (links, eyebrows on light)
+        rose: "#B85C7A", // rose highlight
         // Surfaces / text aliases
-        card: "#FBF8F4",
-        "bg-alt": "#EDE5DB",
-        muted: "#9A8A7C",
-        ink: "#6B5E54",
+        card: "#FFFBF9",
+        "bg-alt": "#FBEDEC", // blush alt section background
+        muted: "#A1858F",
+        ink: "#6E5560",
       },
       fontFamily: {
         serif: ["var(--font-serif)", "Cormorant Garamond", "Georgia", "serif"],
@@ -50,8 +51,8 @@ module.exports = {
         sharp: "2px",
       },
       boxShadow: {
-        soft: "0 4px 24px rgba(43,35,32,0.06)",
-        lift: "0 18px 50px rgba(43,35,32,0.12)",
+        soft: "0 4px 24px rgba(58,34,48,0.08)",
+        lift: "0 18px 50px rgba(58,34,48,0.16)",
       },
       transitionTimingFunction: {
         lux: "cubic-bezier(0.22, 1, 0.36, 1)",

@@ -12,12 +12,21 @@ function jsonLd() {
     description: salon.seo.description,
     image: salon.seo.ogImage,
     telephone: salon.contact.phone,
-    email: salon.contact.email,
+    ...(salon.contact.email ? { email: salon.contact.email } : {}),
     address: { "@type": "PostalAddress", streetAddress: salon.contact.address },
-    priceRange: "$$$",
-    url: "https://maisonlevre.com",
+    priceRange: "$$",
+    url: salon.seo?.siteUrl || "/",
     sameAs: [salon.social.instagram, salon.social.facebook, salon.social.tiktok].filter(Boolean),
     openingHours: salon.hours.map((h) => `${h.day} ${h.time}`),
+    ...(salon.reviews?.rating
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: salon.reviews.rating,
+            reviewCount: salon.reviews.count,
+          },
+        }
+      : {}),
   };
 }
 

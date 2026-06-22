@@ -80,9 +80,11 @@ export default function Booking() {
               <a href={telLink(contact.phone)} className="link-underline block font-serif text-xl text-espresso">
                 {contact.phone}
               </a>
-              <a href={mailLink(contact.email)} className="link-underline block font-sans text-sm tracking-wide text-ink">
-                {contact.email}
-              </a>
+              {contact.email && (
+                <a href={mailLink(contact.email)} className="link-underline block font-sans text-sm tracking-wide text-ink">
+                  {contact.email}
+                </a>
+              )}
             </div>
           </Reveal>
         </div>
@@ -126,9 +128,11 @@ export default function Booking() {
               <button type="submit" className="btn btn-primary w-full sm:w-auto">
                 <span>Request on WhatsApp</span>
               </button>
-              <button type="button" onClick={submitEmail} className="btn btn-ghost w-full sm:w-auto">
-                <span>Send by email</span>
-              </button>
+              {contact.email && (
+                <button type="button" onClick={submitEmail} className="btn btn-ghost w-full sm:w-auto">
+                  <span>Send by email</span>
+                </button>
+              )}
             </div>
 
             <p className="sm:col-span-2 font-sans text-[0.72rem] text-muted">{booking.note}</p>

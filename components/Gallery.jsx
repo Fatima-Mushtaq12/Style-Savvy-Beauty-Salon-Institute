@@ -7,13 +7,6 @@ import { salon } from "@/data/salon-data";
 import Reveal from "./ui/Reveal";
 import SectionHeading from "./ui/SectionHeading";
 
-const spanFor = (size) =>
-  size === "tall"
-    ? "row-span-2"
-    : size === "wide"
-    ? "col-span-2"
-    : "";
-
 export default function Gallery() {
   const { gallery } = salon;
   const [active, setActive] = useState("All");
@@ -76,11 +69,8 @@ export default function Gallery() {
           </Reveal>
         </div>
 
-        {/* Masonry grid */}
-        <motion.div
-          layout
-          className="mt-12 grid auto-rows-[150px] grid-cols-2 gap-3 sm:auto-rows-[200px] lg:auto-rows-[230px] lg:grid-cols-4 lg:gap-4"
-        >
+        {/* Uniform square grid — shows every photo fully (no cropping) */}
+        <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {filtered.map((item, i) => (
               <motion.button
@@ -92,14 +82,14 @@ export default function Gallery() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.96 }}
                 transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                className={`group relative overflow-hidden rounded-sharp ${spanFor(item.size)}`}
+                className="group relative aspect-square overflow-hidden rounded-sharp bg-bone"
                 aria-label={`View ${item.alt}`}
               >
                 <Image
                   src={item.src}
                   alt={item.alt}
                   fill
-                  sizes="(max-width: 1024px) 50vw, 25vw"
+                  sizes="(max-width: 1024px) 50vw, 33vw"
                   className="object-cover transition-transform duration-700 ease-lux group-hover:scale-105"
                 />
                 <span className="pointer-events-none absolute inset-2 border border-champagne/0 transition-all duration-500 group-hover:inset-3 group-hover:border-champagne/70" />
@@ -112,7 +102,7 @@ export default function Gallery() {
               </motion.button>
             ))}
           </AnimatePresence>
-        </motion.div>
+        </div>
       </div>
 
       {/* Lightbox */}
@@ -158,7 +148,7 @@ export default function Gallery() {
               onClick={(e) => e.stopPropagation()}
               className="relative max-h-[82vh] w-full max-w-3xl"
             >
-              <div className="relative aspect-[4/5] w-full">
+              <div className="relative aspect-square w-full">
                 <Image
                   src={filtered[lightbox].src}
                   alt={filtered[lightbox].alt}

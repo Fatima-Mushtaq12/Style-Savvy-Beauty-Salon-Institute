@@ -40,12 +40,14 @@ export default function Contact() {
                     {contact.phone}
                   </a>
                 </div>
-                <div>
-                  <p className="font-sans text-[0.68rem] uppercase tracking-[0.16em] text-muted">Email</p>
-                  <a href={mailLink(contact.email)} className="link-underline mt-2 block font-serif text-lg text-espresso">
-                    {contact.email}
-                  </a>
-                </div>
+                {contact.email && (
+                  <div>
+                    <p className="font-sans text-[0.68rem] uppercase tracking-[0.16em] text-muted">Email</p>
+                    <a href={mailLink(contact.email)} className="link-underline mt-2 block font-serif text-lg text-espresso">
+                      {contact.email}
+                    </a>
+                  </div>
+                )}
               </div>
             </Reveal>
 
