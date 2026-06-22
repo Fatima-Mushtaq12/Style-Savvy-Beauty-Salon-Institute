@@ -155,7 +155,78 @@ export const salon = {
 
   // Extra services shown as a line under the services grid.
   servicesNote:
-    "Also available: Blow-dry · Hair extensions · Permanent make-up · Perms · Shampoo & conditioning · Eyebrow shaping · Hair threading.",
+    "Also available: Hair extensions · Permanent make-up · Perms · Shampoo & conditioning.",
+
+  /* ------------------------------------------------------------- FULL MENU -- */
+  // Complete price list, grouped. Edit names/prices freely.
+  menu: [
+    {
+      group: "Facials",
+      items: [
+        { name: "Fruit Facial", price: "Rs 1,500" },
+        { name: "Gold Facial", price: "Rs 2,500" },
+        { name: "Prime Facial", price: "Rs 3,000" },
+        { name: "AhOrn3+ Facial", price: "Rs 3,000" },
+        { name: "Janssen Facial", price: "Rs 5,000" },
+      ],
+    },
+    {
+      group: "Hair Colour (free haircut)",
+      items: [
+        { name: "Hair Dye — shoulder / medium / waist", price: "6,000 / 8,000 / 10,000" },
+        { name: "Highlights — shoulder / medium / waist", price: "8,000 / 10,000 / 12,000" },
+        { name: "Keratin · Extenso · Rebounding", price: "10,000 / 10,000 / 13,000" },
+      ],
+    },
+    {
+      group: "Hair Services",
+      items: [
+        { name: "Hair Cutting Deal 1 / Deal 2", price: "2,500 / 1,500" },
+        { name: "Hair Treatment", price: "Rs 2,000" },
+        { name: "Hair Wash", price: "Rs 1,000" },
+        { name: "Simple Iron", price: "Rs 2,500" },
+        { name: "Inward / Outward Blow-dry", price: "Rs 2,500" },
+        { name: "Simple Hair Style", price: "Rs 2,500" },
+        { name: "Hairstyle on Demand", price: "Rs 3,000" },
+      ],
+    },
+    {
+      group: "Mani-Pedi & Nails",
+      items: [
+        { name: "Simple Mani-Pedi", price: "Rs 2,000" },
+        { name: "Skintooth Arabian Spa Mani-Pedi", price: "Rs 2,500" },
+        { name: "Nail Colour", price: "Rs 300" },
+        { name: "Simple Nail Fixing", price: "Rs 1,000" },
+      ],
+    },
+    {
+      group: "Massage (for women)",
+      items: [
+        { name: "Full Body Massage", price: "Rs 3,000" },
+        { name: "Back Deep Massage", price: "Rs 1,000" },
+        { name: "Hand & Feet Massage", price: "Rs 900" },
+        { name: "Shoulder Massage", price: "Rs 500" },
+        { name: "Head Massage", price: "Rs 500" },
+      ],
+    },
+    {
+      group: "Body, Brows & Waxing",
+      items: [
+        { name: "Full Body Scrub", price: "Rs 3,000" },
+        { name: "Full Body Polisher", price: "Rs 3,000" },
+        { name: "Eyebrows", price: "Rs 300" },
+        { name: "Upper Lips", price: "Rs 100" },
+        { name: "Body & Brazilian Waxing", price: "Enquire" },
+      ],
+    },
+    {
+      group: "Bridal",
+      items: [
+        { name: "Bridal Deal 1 — makeup, 6D lashes, hair, dupatta, nails + party makeup", price: "Rs 35,000" },
+        { name: "Bridal Deal 2 — Deal 1 + polish, waxing, facial, mani-pedi, brows", price: "Rs 45,000" },
+      ],
+    },
+  ],
 
   /* ------------------------------------------------------------ PROMOTION -- */
   promotion: {
@@ -170,15 +241,14 @@ export const salon = {
   /* -------------------------------------------------------------- GALLERY -- */
   // Placeholder tiles — replace with real photos in /public/images.
   // size kept for compatibility; the gallery now shows photos at full shape.
+  // Real salon photos. Add categories (e.g. "Facial", "Hair", "Bridal") if you'd
+  // like the filter tabs to appear.
   gallery: [
-    { id: "g1", src: "/images/gallery-1.svg", alt: "Hydra facial glow", category: "Skin", size: "std" },
-    { id: "g2", src: "/images/gallery-2.svg", alt: "Hair colour & highlights", category: "Hair", size: "std" },
-    { id: "g3", src: "/images/gallery-3.svg", alt: "Bridal make-up", category: "Makeup", size: "std" },
-    { id: "g4", src: "/images/gallery-4.svg", alt: "Keratin-smooth hair", category: "Hair", size: "std" },
-    { id: "g5", src: "/images/gallery-5.svg", alt: "Mani & pedi", category: "Nails", size: "std" },
-    { id: "g6", src: "/images/gallery-6.svg", alt: "Lash extensions", category: "Lash & Brow", size: "std" },
-    { id: "g7", src: "/images/gallery-7.svg", alt: "Relaxing massage", category: "Massage", size: "std" },
-    { id: "g8", src: "/images/gallery-8.svg", alt: "Glamour make-up look", category: "Makeup", size: "std" },
+    { id: "g1", src: "/images/gallery-1.webp", alt: "Style Savvy — salon work", category: "" },
+    { id: "g2", src: "/images/gallery-2.webp", alt: "Style Savvy — salon work", category: "" },
+    { id: "g3", src: "/images/gallery-3.webp", alt: "Style Savvy — salon work", category: "" },
+    { id: "g4", src: "/images/gallery-4.webp", alt: "Style Savvy — salon work", category: "" },
+    { id: "g5", src: "/images/gallery-5.webp", alt: "Style Savvy — salon work", category: "" },
   ],
 
   /* --------------------------------------------------------------- VIDEOS -- */
