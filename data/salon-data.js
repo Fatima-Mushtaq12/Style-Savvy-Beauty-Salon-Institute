@@ -15,7 +15,7 @@ export const salon = {
   brand: {
     name: "Style Savvy Beauty Salon & Institute",
     tagline: "Beauty, brought to life.",
-    logo: "/images/logo.jpg",
+    logo: "", // shows the salon name in the navbar (no logo image)
 
     signature: "Led by Sumbal",
   },
@@ -61,8 +61,6 @@ export const salon = {
       "From a relaxing facial to bridal glamour, every service is carried out with care, skill and genuinely cooperative staff — at prices that feel fair.",
     ],
     image: "/images/about.svg",
-    heroImage: "/images/hero.png", // your uploaded hero banner
-    heroBanner: true, // banner already has text — only the booking buttons overlay
     stats: [
       { value: "4.5★", label: "Google rating" },
       { value: "119", label: "Google reviews" },
