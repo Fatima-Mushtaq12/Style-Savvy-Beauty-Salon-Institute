@@ -259,6 +259,10 @@ export const salon = {
     { id: "v3", title: "Behind the chair", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/27019784644313175/", poster: "/images/video-3.svg" },
     { id: "v4", title: "Glow facial", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/944872954752567/", poster: "/images/video-4.svg" },
     { id: "v5", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/1509899604510632/", poster: "/images/video-1.svg" },
+    { id: "v6", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/875916108128572/", poster: "/images/video-2.svg" },
+    { id: "v7", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/1523486998874573/", poster: "/images/video-3.svg" },
+    { id: "v8", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/1865695881003696/", poster: "/images/video-4.svg" },
+    { id: "v9", title: "Style Savvy reel", platform: "facebook", embed: true, url: "https://www.facebook.com/reel/836256288750333/", poster: "/images/video-1.svg" },
   ],
 
   /* ----------------------------------------------------------------- TEAM -- */
